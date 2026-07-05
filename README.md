@@ -9,22 +9,23 @@ Currently, I am focused on improving my skills in **Python, FastAPI, machine lea
 
 ### 🚀 Featured Projects
 
-#### SmartCV Analyzer
+#### [SmartCV Analyzer](https://github.com/EmirhanB016/smartcv-analyzer) | [Live Demo](https://smartcv-analyzer.onrender.com)
+
 AI-powered CV and job description compatibility analyzer built with **FastAPI, NLP, Docker, and JavaScript**.
 
 - Compares PDF/DOCX resumes with job descriptions
 - Calculates compatibility scores using keyword matching, CV section analysis, and semantic similarity
-- Provides Turkish improvement suggestions
+- Generates Turkish feedback and improvement suggestions
 - Includes pytest tests, Postman collection, Docker setup, and Render deployment
 
-#### RealTimeSys Tracker
+#### [RealTimeSys Tracker](https://github.com/EmirhanB016/RealTime-SysTracker)
 Real-time hardware monitoring desktop application built with **C# and Windows Forms**.
 
 - Monitors CPU, GPU, and RAM sensor data in real time
 - Uses asynchronous timers and SQLite logging
 - Includes system tray integration and startup behavior
 
-#### Peach Ripeness Detector
+#### [Peach Ripeness Detector](https://github.com/EmirhanB016/PeachRipenessCalculator)
 Deep learning-based image classification project built with **TensorFlow and Flask**.
 
 - Classifies peach images by ripeness level
@@ -57,8 +58,7 @@ Deep learning-based image classification project built with **TensorFlow and Fla
 - Natural Language Processing
 - Computer Vision
 - Desktop Applications
-- Virtual Reality Development
-
+  
 ---
 
 ### 📫 How to reach me
