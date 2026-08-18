@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm **Emirhan Berat Beyoğlu**, a 3rd-year Computer Engineering student at Bursa Uludağ University.  
+I'm **Emirhan Berat Beyoğlu**, a 4th-year Computer Engineering student at Bursa Uludağ University.  
 I enjoy building practical software projects that combine backend development, artificial intelligence, computer vision, and real-world problem solving.
 
 Currently, I am focused on improving my skills in **Python, FastAPI, machine learning, NLP, computer vision, and C# desktop applications**.
